@@ -1,0 +1,341 @@
+Vaibhavwadi 416810
+Devgad 416613
+Malwan 416606
+Sawantwadi
+Kudal 416520
+Vengurla 416512
+Dodamarg 416512 (Kasal)
+Ratnagiri 415612 / 415639
+Sangameshwar 415611 (Deorukh)
+Lanja 416701
+Rajapur 416702
+Chiplun 415605
+Guhagar 415703
+Dapoli 415712
+Mandangad 415203
+Khed 415718
+Pen 402107
+Alibaug 402201
+Murud 413510
+Panvel 410206
+Uran 400702
+Karjat (Matheran) 410201
+Khalapur 410202
+Tala 402111
+Roha 402109
+Sudhagad (Pali) 410205
+Mahad 402301
+Poladpur 402303
+Shrivardhan 402110
+Mhasla 402105
+Kurla 400070 (Mulund) 400081
+Andheri 400069
+Borivali 400066
+Kalyan 421301
+Murbad 421401
+Bhiwandi 421308
+Shahapur 421601
+Ulhasnagar 421004
+Ambarnath 421501
+Vasai 401208
+Dahanu 401602
+Talasari 401606
+Jawhar 401603
+Mokhada 401604
+Vada 421303
+Vikramgad 401605
+Nashik422001
+Igatpuri 422403
+Dindori 422202
+Peth 415407
+Trimbakeshwar 422212
+Kalwan 423501
+Deola 423102
+Surgana 422211
+Baglan (Satana) 632007
+Nandgaon 423106
+Chandwad 423101
+Sinnar 422103
+Yeola 423401
+Nandurbar425412
+Navapur 425418
+Shahada 425409
+Akkalkuwa 425415
+Akrani (Dhadgaon) 425414
+Dhule424001
+Sakri 424304
+Shirpur 425405
+Jamner 424206
+Erandol 425109
+Dharangaon 425105
+Bhusawal 425201
+Raver 425508
+Muktainagar (Edalabad) 425306
+Bodwad 435310
+Yawal 425301
+Parola 425111
+Chopda 425107
+Bhadgaon 424105
+Chalisgaon 424101
+Buldhana 443001
+Chikhli 396521
+Jalgaon Jamod 443204
+Sangrampur 444202
+Malkapur 443101
+Motala 443103
+Nandura 443404
+Khamgaon 444303
+Shegaon 444203
+Mehkar 443301
+Sindkhed Raja 443203
+Lonar 443302
+Akola 444001
+Akot 444101
+Telhara 444108
+Balapur 444302
+Patur 444501
+Murtajapur 444107
+Barshitakli 444401
+Washim 444505
+Malegaon 423203
+Risod 444506
+Mangrulpir 444403
+Karanja 444105
+Manora 444404
+Amravati 444601
+Bhatukali 444602
+Nandgaon Khandeshwar 444708
+Dharni (Amravati) 444702
+Chikhaldara 444807
+Achalpur 444806
+Chandurbazar 444704
+Morshi 444905
+Warud 444906
+Daryapur 444803
+Anjangaon-Surji 444705
+Chandur 444904
+Dhamangaon 444707
+Tiosa 444903
+Wardha 461331
+Deoli 442101
+Seloo 442104
+Arvi 442201
+Ashti 414203
+Karanja 444105
+Hinganghat 442301
+Samudrapur 442305
+Nagpur (Urban)
+Nagpur (Rural)
+Kamptee 441001
+Hingna 441110
+Katol 441302
+Narkhed 441301
+Savner 441107
+Kalameshwar 441501
+Ramtek 441106
+Mouda 431601
+Parseoni 441105
+Umred 441203
+Kuhi 441202
+Bhiwapur 441201
+Bhandara 441201
+Tumsar 441912
+Pauni 441910
+Mohadi 441909
+Sakoli 441802
+Lakhni 441804
+Lakhandur 441803
+Gondia 441601
+Tirora 441911
+Goregaon 400063
+Arjuni Morgaon 441701
+Amgaon 441902
+Salekasa 441916
+Sadak Arjuni 441807
+Deori 441901
+Gadchiroli 442605
+Dhanora 442606
+Chamorshi 442603
+Mulchera 442707
+Desaiganj (Vadasa) 441207
+Armori 441208
+Kurkheda 442605
+Korchi 441209
+Aheri 442705
+Bhamragad 442710
+Sironcha 442504
+Chandrapur442402
+Mul 441224
+Ballarpur 442701
+Pombhurna 441224
+Gondpimpri 442903
+Warora 442907
+Chimur 442903
+Bhadravati 442902
+Bramhapuri 441206
+Nagbhid 441205
+Sindewahi 441222
+Rajura 442905
+Korpana 442916
+Jivati 442908
+Yavatmal 445001
+Arni 445103
+Babhulgaon 445101
+Kalamb 445401
+Darwha 445202
+Digras 445203
+Ner 445102
+Pusad 445204
+Umarkhed 445206
+Mahagaon 445205
+Kelapur (Pandharkawada) 445302
+Ralegaon 445402
+Ghatanji 445402
+Wani 445304
+Maregaon 445303
+Zari Jamani
+Nanded 431601
+Ardhapur 431704
+Mudkhed 431806
+Bhokar 431801
+Umri 431807
+Loha 431708
+Kandhar 431714
+Kinwat 431804
+Himayatnagar 431802
+Hadgaon 431717
+Mahur 788830
+Deglur 431717
+Mukhed 431715
+Dharmabad 431809
+Biloli 431710
+Naigaon (Khairgaon) 441303
+Hingoli 431513
+Sengaon 431542
+Kalamnuri 431702
+Basmath 431512
+Aundha Nagnath 411007
+Parbhani 431401
+Sonpeth 431516
+Gangakhed 431514
+Palam 110045
+Purna 431511
+Sailu 431503
+Jintur 431509
+Manwath 431505
+Pathri 431506
+Jalna 431203
+Bhokardan 431114
+Jafrabad 365540
+Badnapur 431202
+Ambad 431204
+Ghansawangi 431209
+Partur 431501
+Mantha 431504
+Aurangabad 431001
+Kannad 431103
+Soegaon 431150
+Sillod 431112
+Phulambri 431111
+Khuldabad 431102
+Vaijapur 423701
+Gangapur 431109
+Paithan 431107
+Beed 431122
+Ashti 414202
+Patoda 414204
+Shirur-Kasar 412210
+Georai 431127
+Majalgaon 431131
+Kaij 431123
+Dharur 431124
+Parli 431515
+Ambejogai 431517
+Latur 413512
+Renapur 413527
+Ahmedpur 413515
+Jalkot 413532
+Chakur 413513
+Shirur Anantpal 413544
+Ausa 413520
+Nilanga 413521
+Deoni 413521
+Udgir 413517
+Osmanabad 413501
+Tuljapur 413601
+Bhum 413504
+Paranda 413502
+Washi 413503
+Kalamb 413507
+Lohara 413608
+Umarga 413606
+Solapur North
+Barshi 413401
+Akkalkot 413216
+Madha 413209
+Karmala 413203
+Pandharpur 413304
+Mohol 413213
+Malshiras 413107
+Sangole 413307
+Mangalvedhe 413305
+Nagar 414001
+Shevgaon 414502
+Pathardi 414102
+Parner 414302
+Sangamner 422605
+Kopargaon 423601
+Akole 422601
+Shrirampur 413709
+Nevasa 414603
+Rahata 423107
+Shrigonda 413701
+Karjat 410201
+Jamkhed 413201
+Pune City 411002
+Haveli 411023
+Haveli - PCMC, PCMC 411044
+Khed (Rajgurunagar) 415718
+Junnar 410502
+Ambegaon (Ghodegaon) 411046
+Maval (Vadgaon) 410401
+Mulshi (Paud) 412108
+Shirur 412210
+Purandhar (Saswad) 412301
+Velhe 412212
+Bhor 412206
+Baramati 413102
+Indapur 413106
+Daund 413801
+Satara 415001
+Jaoli 413608
+Koregaon 415501
+Wai 412803
+Mahabaleshwar 412806
+Khandala 410301
+Phaltan 415523
+Maan (Dahiwadi) 411057
+Khatav (Vaduj) 415505
+Karad 415110
+Miraj 416416
+Kavathe-Mahankal 413002
+Tasgaon 416312
+Jat 416404
+Walwa (Islampur) 416313
+Shirala 415408
+Khanapur-Vita 415307
+Atpadi 415306
+Palus 416310
+Kadegaon 415013
+Karvir 416010
+Panhala 416201
+Shahuwadi 416215
+Kagal 416216
+Hatkanangale 416109
+Shirol 416103
+Radhanagari 416212
+Gaganbawada 416206
+Bhudargad 416209
+Gadhinglaj 416502
+Chandgad 416509
+Ajra 416505
